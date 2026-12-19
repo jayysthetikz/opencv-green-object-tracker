@@ -6,9 +6,7 @@ Real-time green object detection and tracking in Python using OpenCV HSV colour 
 ### Live Tracking Video
 
 
-
-Uploading Color_Tracker_.mp4…
-
+https://github.com/user-attachments/assets/90e8e14d-5b70-4c0e-98c1-b46de78a4a77
 
 
 ### Detection Screenshots
