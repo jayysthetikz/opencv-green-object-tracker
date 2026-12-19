@@ -4,7 +4,6 @@ Real-time webcam script that isolates green objects using HSV colour thresholdin
 
 ## Demo
 
-Add your cropped side-by-side screenshots here:
 ![Gourd detection](Image_1.png)
 ![Potted plant detection](Image_2.png)
 
