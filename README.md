@@ -5,8 +5,8 @@ Real-time webcam script that isolates green objects using HSV colour thresholdin
 ## Demo
 
 Add your cropped side-by-side screenshots here:
-- `Image_1.png` — smooth, pale-green object (single clean mask)
-- `Image_2.png` — textured, multi-leaf plant (clustered mask)
+![Gourd detection](Image_1.png)
+![Potted plant detection](Image_2.png)
 
 ## How it works
 1. Captures live frames from the webcam and mirrors them horizontally (`cv2.flip`).
