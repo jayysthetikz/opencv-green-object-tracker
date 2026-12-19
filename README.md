@@ -2,11 +2,8 @@
 
 Real-time green object detection and tracking in Python using OpenCV HSV colour masking, contour filtering, and bounding boxes.
 
-## Demo
 
 ### Live Tracking Video
-
-
 
 
 
